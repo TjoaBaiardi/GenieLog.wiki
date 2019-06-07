@@ -1,4 +1,4 @@
-Cours de Génie logiciel<\n>
+Cours de Génie logiciel`\n`
 Haute-école ARC
 Neuchâtel, Suisse
 
