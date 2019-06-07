@@ -14,7 +14,9 @@ Données de l'exercice
 	- y publier votre projet SuperPile
 	- créer un readme
 	- créer un wiki et documenter le projet
+
 #################################################################
+
 Réaliser une classe SuperPile qui travaille avec des entiers et propose les opérations suivantes :
 		Empiler(int)	- Ajoute un entier qui vient se mettre au sommet de la Pile
 		Depiler()	- renvoie l'entier au sommet de la Pile, et le retire de la Pile
